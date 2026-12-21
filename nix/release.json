@@ -1,0 +1,17 @@
+{
+  "version": "0.61.39",
+  "assets": {
+    "x86_64-linux": {
+      "url": "https://github.com/danielbodart/treesinger/releases/download/v0.61.39/treesinger-linux-x64",
+      "hash": "sha256-ivM8ZmqTCyNEEmFmMvvEXMbmhgrX3JbvN/RHpz8dDGE="
+    },
+    "aarch64-linux": {
+      "url": "https://github.com/danielbodart/treesinger/releases/download/v0.61.39/treesinger-linux-arm64",
+      "hash": "sha256-OtYTh8pj6Vl9F8RlATp41kgvLxlPGXZ014r0SaMEhwI="
+    },
+    "armv7l-linux": {
+      "url": "https://github.com/danielbodart/treesinger/releases/download/v0.61.39/treesinger-linux-armv7",
+      "hash": "sha256-TZqpXtH1NpPj9jvrz+cmI1Jd2dLsZzX1Bz+BHYTGL5k="
+    }
+  }
+}
